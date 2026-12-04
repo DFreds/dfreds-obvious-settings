@@ -40,7 +40,7 @@
 - Displays what settings are client based or world based
 - Shows when a setting is not set to its default value
 
-![Obvious Settings](https://www.dfreds-modules.com/assets/images/showcase-4a2af17ca298bcd87bb0d5505a0642a4.png)
+![Obvious Settings](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/obvious-settings/img/showcase.png)
 
 ## Getting Started
 
