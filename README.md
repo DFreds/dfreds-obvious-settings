@@ -35,12 +35,19 @@
     <b>DFreds Obvious Settings</b> is a FoundryVTT module that makes the settings configuration more obvious in various ways.
 </p>
 
+## Overview
+
+Obvious Settings adds an icon to each setting in Foundry's settings window. A
+globe marks world settings, which apply to everyone. A user icon marks client
+settings, which are personal to each player. It also marks any setting that has
+been changed from its default and shows the default value.
+
 ## Features
 
 - Displays what settings are client based or world based
 - Shows when a setting is not set to its default value
 
-![Obvious Settings](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/obvious-settings/img/showcase.png)
+![Changing a setting and seeing it marked](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/obvious-settings/img/change-setting.gif)
 
 ## Getting Started
 
