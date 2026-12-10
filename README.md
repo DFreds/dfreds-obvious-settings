@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-    <b>DFreds Obvious Settings</b> is a FoundryVTT module that makes the settings configuration more obvious in various ways.
+    <b>DFreds Obvious Settings</b> is a Foundry VTT module that shows setting scope and non-default values in Foundry's settings window.
 </p>
 
 ## Overview
@@ -44,8 +44,8 @@ been changed from its default and shows the default value.
 
 ## Features
 
-- Displays what settings are client based or world based
-- Shows when a setting is not set to its default value
+- Display whether each setting is client-scoped or world-scoped
+- Highlight settings that differ from their default value and show the default
 
 ![Changing a setting and seeing it marked](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/obvious-settings/img/change-setting.gif)
 
