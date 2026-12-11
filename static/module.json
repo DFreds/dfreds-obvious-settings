@@ -1,7 +1,7 @@
 {
     "id": "dfreds-obvious-settings",
     "title": "DFreds Obvious Settings",
-    "description": "A FoundryVTT module that indicates if a setting is a world or client scope.",
+    "description": "A Foundry VTT module that shows whether each setting is world or client scoped and highlights non-default values.",
     "version": "1.0.0",
     "compatibility": {
         "minimum": 14,
