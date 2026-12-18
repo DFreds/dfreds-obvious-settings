@@ -50,6 +50,8 @@ been changed from its default and shows the default value.
 
 ![Changing a setting and seeing it marked](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/obvious-settings/img/change-setting.gif)
 
+![Hidden settings shown as read-only entries in the settings window](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/obvious-settings/img/hidden-settings.png)
+
 ## Getting Started
 
 ### See the [documentation](https://www.dfreds-modules.com/free-modules/obvious-settings) page for details.

@@ -40,6 +40,7 @@
 
     .obvious-settings-json {
         width: 100%;
+        min-width: 0;
 
         > summary {
             cursor: pointer;
@@ -52,18 +53,30 @@
         > pre {
             margin: 0.35rem 0 0;
             padding: 0.5rem;
+            max-width: 100%;
             max-height: 200px;
             overflow: auto;
             border: 1px solid var(--color-border-light-primary, rgba(128, 128, 128, 0.35));
             border-radius: 4px;
             font-family: var(--font-mono, monospace);
             font-size: 0.8em;
+            line-height: 1.4;
             white-space: pre;
             user-select: text;
+
+            > code {
+                display: block;
+                padding: 0;
+                border: none;
+                background: transparent;
+                white-space: pre;
+                font: inherit;
+            }
         }
     }
 
     &:has(.obvious-settings-json[open]) > .form-fields {
         flex: 0 0 100%;
+        min-width: 0;
     }
 }
