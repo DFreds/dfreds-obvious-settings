@@ -1,0 +1,9 @@
+{
+    "ObviousSettings": {
+        "Default": "Predeterminado",
+        "Setting": {
+            "ShowNonDefaultIndicatorsName": "Mostrar indicadores de valores no predeterminados",
+            "ShowNonDefaultIndicatorsHint": "Muestra un indicador junto a las opciones de configuración que difieren de su valor predeterminado e incluye el valor predeterminado debajo."
+        }
+    }
+}
