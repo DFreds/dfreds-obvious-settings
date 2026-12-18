@@ -46,6 +46,7 @@ been changed from its default and shows the default value.
 
 - Display whether each setting is client-scoped or world-scoped
 - Highlight settings that differ from their default value and show the default
+- Optionally display hidden settings (`config: false`) as read-only entries in the settings window
 
 ![Changing a setting and seeing it marked](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/obvious-settings/img/change-setting.gif)
 

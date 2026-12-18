@@ -1,9 +1,13 @@
 {
     "ObviousSettings": {
         "Default": "Predeterminado",
+        "HiddenSettings": "Configuración oculta",
+        "HiddenSettingTooltip": "Configuración oculta (solo lectura)",
         "Setting": {
             "ShowNonDefaultIndicatorsName": "Mostrar indicadores de valores no predeterminados",
-            "ShowNonDefaultIndicatorsHint": "Muestra un indicador junto a las opciones de configuración que difieren de su valor predeterminado e incluye el valor predeterminado debajo."
+            "ShowNonDefaultIndicatorsHint": "Muestra un indicador junto a las opciones de configuración que difieren de su valor predeterminado e incluye el valor predeterminado debajo.",
+            "ShowHiddenSettingsName": "Mostrar configuración oculta",
+            "ShowHiddenSettingsHint": "Muestra las opciones de configuración ocultas (registradas con config en false) como entradas de solo lectura en la ventana de configuración."
         }
     }
 }

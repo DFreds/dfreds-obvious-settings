@@ -1,9 +1,13 @@
 {
     "ObviousSettings": {
         "Default": "Default",
+        "HiddenSettings": "Hidden Settings",
+        "HiddenSettingTooltip": "Hidden setting (read-only)",
         "Setting": {
             "ShowNonDefaultIndicatorsName": "Show Non-Default Indicators",
-            "ShowNonDefaultIndicatorsHint": "Show an indicator next to settings that differ from their default value, with the default value listed below."
+            "ShowNonDefaultIndicatorsHint": "Show an indicator next to settings that differ from their default value, with the default value listed below.",
+            "ShowHiddenSettingsName": "Show Hidden Settings",
+            "ShowHiddenSettingsHint": "Show hidden settings (registered with config set to false) as read-only entries in the settings window."
         }
     }
 }
